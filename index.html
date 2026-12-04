@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IELTS Academic Reading – Rags, bones and recycling bins</title>
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--ink:#17231f;--mute:#5d6c66;--line:#d3ddd8;--acc:#0f6b57;--acc-ink:#fff;--hl:#ffe27a;--ok:#12794a;--okbg:#dcf3e6;--bad:#b3261e;--badbg:#fbe1de;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--card:#18231f;--ink:#e6efeb;--mute:#9bb0a8;--line:#2c3c36;--acc:#58c7a8;--acc-ink:#07201a;--hl:#7a6414;--ok:#6fdca2;--okbg:#17382a;--bad:#ff9a92;--badbg:#401a17}}
+:root[data-theme="dark"]{--bg:#0f1714;--card:#18231f;--ink:#e6efeb;--mute:#9bb0a8;--line:#2c3c36;--acc:#58c7a8;--acc-ink:#07201a;--hl:#7a6414;--ok:#6fdca2;--okbg:#17382a;--bad:#ff9a92;--badbg:#401a17}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{height:100%;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:8px 10px;background:var(--card);border-bottom:1px solid var(--line)}
+header h1{font:700 15px/1.2 Georgia,"Times New Roman",serif;margin:0;flex:1 1 140px}
+header h1 small{display:block;font:400 12px system-ui,sans-serif;color:var(--mute)}
+button{font:inherit;font-size:14px;min-height:38px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.on,button.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:8px 0 0 8px;margin:0}.seg button:last-child{border-radius:0 8px 8px 0}
+.tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#timer{font-variant-numeric:tabular-nums;min-width:64px}
+main{flex:1;min-height:0;display:flex;flex-direction:column}
+.pane{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 14px 40px;min-height:0}
+#tp{flex:1}#qp{flex:1;background:var(--bg)}
+[data-mode=text] #qp,[data-mode=text] #sp,[data-mode=q] #tp,[data-mode=q] #sp{display:none}
+[data-mode=both] #tp{flex:0 0 50%}
+#sp{flex:0 0 22px;background:var(--line);touch-action:none;cursor:row-resize;display:flex;align-items:center;justify-content:center}
+#sp::after{content:"";width:44px;height:4px;border-radius:2px;background:var(--mute)}
+@media (min-width:700px) and (min-aspect-ratio:1/1){main{flex-direction:row}#sp{cursor:col-resize}#sp::after{width:4px;height:44px}}
+.read{max-width:68ch;margin:0 auto;font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+.read h2{font-size:1.25em;margin:.2em 0 .1em}.read .by{font-style:italic;color:var(--mute);margin:0 0 1em}
+.read p{margin:0 0 1em}
+mark{background:var(--hl);color:inherit;border-radius:2px}
+.qs{max-width:68ch;margin:0 auto}
+.qs h3{font-size:1.05em;margin:1.2em 0 .2em}.qs h3:first-child{margin-top:0}
+.rule{font-size:14px;color:var(--mute);margin:0 0 10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.box h4{margin:0 0 4px;font-size:1em}.box em{color:var(--mute);display:block;margin:8px 0 2px}
+.box ul{margin:2px 0;padding-left:20px}.box li{margin:6px 0}
+.b{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;margin:2px 2px;flex-wrap:wrap}
+.b i{font:700 12px system-ui;background:var(--acc);color:var(--acc-ink);border-radius:10px;padding:1px 7px;font-style:normal}
+.b input{font:inherit;font-size:16px;width:9.5em;max-width:100%;min-height:36px;padding:2px 8px;border:0;border-bottom:2px solid var(--mute);background:transparent;color:var(--ink);border-radius:4px 4px 0 0}
+.b input:focus{outline:none;border-color:var(--acc);background:var(--card)}
+.b.ok input{background:var(--okbg);border-color:var(--ok)}.b.bad input{background:var(--badbg);border-color:var(--bad)}
+.b .k{font-size:13px;font-weight:600;color:var(--ok)}.b.bad .k{color:var(--bad)}
+.flow{display:flex;flex-direction:column;gap:6px}
+.fb{border:1px solid var(--mute);border-radius:8px;padding:8px 10px;background:var(--card);font-size:15px}
+.ar{text-align:center;color:var(--mute);line-height:1}
+.branch{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lbl{font-size:13px;color:var(--mute);text-align:center}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;margin:6px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
+#score{display:none;margin:12px 0;padding:12px 14px;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700}
+.act{display:flex;gap:8px;margin-top:16px}.act button{flex:1}
+.hint{font-size:13px;color:var(--mute);margin:0 0 10px}
+</style>
+</head>
+<body>
+<div id="app" data-mode="both">
+<header>
+ <h1>Rags, bones and recycling bins<small>Academic Reading · Questions 1–14</small></h1>
+ <div class="seg" role="group" aria-label="View">
+  <button data-m="text">Text</button><button data-m="both">Split</button><button data-m="q">Questions</button>
+ </div>
+ <div class="tools">
+  <button id="timer" title="Tap to pause">0:00</button>
+  <button id="hl" title="Select text, then tap">Highlight</button>
+  <button id="sm" aria-label="Smaller text">A−</button><button id="lg" aria-label="Larger text">A+</button>
+ </div>
+</header>
+<main id="main">
+<section class="pane" id="tp"><article class="read" id="read">
+<h2>Rags, bones and recycling bins</h2>
+<p class="by">Tim Cooper investigates the history of waste recovery.</p>
+<p>As concern mounts that the consumer society may be ecologically unsustainable, historians have begun to interest themselves in past efforts to achieve efficient use of scarce resources. Far from being a recent innovation, recycling and reuse of household cast-offs have a long history. In early modern Britain, one of the most characteristic forms of recycling has been the trade in second-hand clothing, which has survived to the present day in the shape of the ubiquitous charity shop. The cost of buying new ensured that many among the lower orders of eighteenth-century English society relied on second-hand apparel. The rag fairs of the rapidly growing cities and a network of tradesmen and pawnbrokers supplied this trade. Some historians have argued that the second-hand trade played an important role in the nascent development of mass consumerism and fashion; demand was so high that there was a ready market for stolen clothes.</p>
+<p>Recycling was not restricted to the clothing trade. A much wider culture of reuse existed. This included, for example, the recycling of building materials from demolished buildings, the repair or reuse of most metal goods, and the use of old rags in the paper industry. The paper industry was almost wholly reliant upon recycling for its raw materials. Recycling was thus an important component of the pre-industrial economy, enabling it to cope with shortages of raw materials and aiding the poor. Pre-industrial recycling was largely a response to chronically low levels of production. After 1800, industrialisation, urbanisation and population growth would see the emergence of a new problem – waste – and give a new significance to recycling.</p>
+<p>Of course, the generation of urban waste was not new in itself, but the scale of waste production after 1800 certainly was. The treatment and disposal of domestic waste became a problem of the first order. From the 1850s the problem of human waste disposal was being addressed by the construction of sewerage systems; the domestic refuse problem, however, remained relatively neglected until 1875. Up until 1900 most urban areas relied on private contractors for waste disposal, who operated only with the minimum of environmental regulation. This was the context in which the Victorian dust-yards, immortalised in Charles Dickens’ novel <i>Our Mutual Friend</i>, emerged.</p>
+<p>These yards sprang up either in or around many major cities in the nineteenth century, but were particularly characteristic of London. The dust-yards made their money by employing men, women and children to sift and sort through the filth in search of items of value, such as rags and metals. These were then sold to contract merchants. A large proportion of the material that remained after sorting was dust and cinders; where possible these were sold as a fertiliser or fuel source, but where no market existed they were dumped either on land or at sea.</p>
+<p>The dust-yards were the most notorious of the nineteenth-century waste trades. In <i>Dangerous Trade</i> (1902), industrial health expert Thomas Oliver stated that ‘under all circumstances dust-sorting is dirty and disagreeable work’. The uniquely unpleasant conditions of the yards meant that dust-women formed ‘a class by themselves, and so the work becomes more or less hereditary’. The workers also received marginal reward for their efforts. By 1900 the average wages of women in contractors’ yards in London were only between seven and eight shillings per week. As a result the dust-yards were increasingly controversial by the end of the nineteenth century. At the same time, the waste continued to grow. The 1875 Public Health Act had given local authorities a legal responsibility to remove and dispose of domestic waste. However, the last years of the century saw a solution to the apparently insoluble problem of what to do with the refuse of Britain’s cities. A means, in the eyes of experts, to achieve the perfect removal of waste without resort to either the dust-yard or the tip: the incinerator.</p>
+</article></section>
+<div id="sp" role="separator" aria-label="Drag to resize"></div>
+<section class="pane" id="qp"><div class="qs" id="qs"></div></section>
+</main>
+</div>
+<script>
+var B=function(n){return '<span class="b" data-n="'+n+'"><i>'+n+'</i><input data-q="'+n+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Answer '+n+'"></span>'};
+var KEY={1:['clothing','clothes','apparel'],2:['building materials','metal goods','metal'],3:['metal','metal goods','building materials'],4:['paper'],5:['raw materials'],6:['the poor','poor'],7:['waste'],8:['private contractors'],9:['dust yards','dust yard'],10:['dust','cinders'],11:['cinders','dust'],12:['fuel source'],13:['sea'],14:['c']};
+var SHOW={1:'clothing',2:'building materials',3:'metal',4:'paper',5:'raw materials',6:'the poor',7:'waste',8:'private contractors',9:'dust-yards',10:'dust',11:'cinders',12:'fuel source',13:'sea',14:'C'};
+document.getElementById('qs').innerHTML=
+'<h3>Questions 1–7</h3><p class="rule">Complete the notes using <b>NO MORE THAN TWO WORDS</b> from the text.</p>'+
+'<div class="box"><h4>The history of recycling in the UK</h4><em>Eighteenth-century Britain</em><ul>'+
+'<li>People recycled products such as<ul><li>used '+B(1)+'</li><li>'+B(2)+'</li><li>anything made from '+B(3)+'</li><li>old cloth.</li></ul></li>'+
+'<li>The '+B(4)+' business relied heavily on recycled materials.</li>'+
+'<li>Recycling had two main advantages:<ul><li>it provided necessary '+B(5)+'</li><li>it helped '+B(6)+'.</li></ul></li></ul>'+
+'<em>Nineteenth-century Britain</em><ul><li>More refuse was created by an increase in the number of<ul><li>i) big cities</li><li>ii) inhabitants</li></ul>and<ul><li>iii) increasing '+B(7)+'.</li></ul></li></ul></div>'+
+'<h3>Questions 8–13</h3><p class="rule">Complete the flowchart using <b>NO MORE THAN TWO WORDS</b> from the text.</p>'+
+'<div class="box"><h4>The processing of waste up until the 1900s</h4><div class="flow">'+
+'<div class="fb">Waste collected by '+B(8)+'</div><div class="ar">↓</div>'+
+'<div class="fb">Waste taken to the '+B(9)+'</div><div class="ar">↓</div>'+
+'<div class="fb">Refuse checked for valuables</div><div class="ar">↓ &nbsp; ↘</div>'+
+'<div class="branch"><div class="fb">Sold to merchants</div><div class="fb">'+B(10)+' and '+B(11)+' left behind</div></div><div class="ar">↓ &nbsp; or &nbsp; ↓</div>'+
+'<div class="branch"><div class="fb">Remains used in agriculture or as '+B(12)+'</div><div class="fb">Remains disposed of on the ground or in the '+B(13)+'</div></div></div></div>'+
+'<h3>Question 14</h3><p class="rule">Choose the correct answer <b>A, B, C</b> or <b>D</b>.</p>'+
+'<p style="margin:0 0 6px">In the final paragraph, what are we told about waste disposal at the end of the nineteenth century?</p><div id="q14">'+
+[['A','It was a respected business.'],['B','The work was relatively well-paid.'],['C','Authorities decided to burn the waste.'],['D','Disposal of waste had not yet been regulated.']].map(function(o){return '<label class="opt" data-v="'+o[0].toLowerCase()+'"><input type="radio" name="q14" value="'+o[0].toLowerCase()+'"><span><b>'+o[0]+'</b> &nbsp;'+o[1]+'</span></label>'}).join('')+'</div>'+
+'<div id="score" role="status"></div><div class="act"><button class="pri" id="chk">Check answers</button><button id="rst">Clear all</button></div>'+
+'<p class="hint" style="margin-top:14px">Tip: copy words exactly as they appear in the text. Spelling counts.</p>';
+
+var app=document.getElementById('app'),tp=document.getElementById('tp'),main=document.getElementById('main'),sp=document.getElementById('sp');
+var norm=function(s){return s.toLowerCase().replace(/[-–]/g,' ').replace(/\s+/g,' ').trim()};
+var inputs=[].slice.call(document.querySelectorAll('.b input'));
+/* view modes */
+function setMode(m){app.dataset.mode=m;[].forEach.call(document.querySelectorAll('[data-m]'),function(b){b.classList.toggle('on',b.dataset.m===m)})}
+[].forEach.call(document.querySelectorAll('[data-m]'),function(b){b.onclick=function(){setMode(b.dataset.m)}});
+setMode(window.innerWidth<700&&window.innerHeight>600?'both':'both');
+/* splitter */
+var drag=false;
+sp.addEventListener('pointerdown',function(e){drag=true;sp.setPointerCapture(e.pointerId)});
+sp.addEventListener('pointerup',function(){drag=false});
+sp.addEventListener('pointermove',function(e){if(!drag)return;var r=main.getBoundingClientRect(),row=getComputedStyle(main).flexDirection==='row';
+ var p=row?(e.clientX-r.left)/r.width:(e.clientY-r.top)/r.height;p=Math.max(.15,Math.min(.85,p));tp.style.flex='0 0 '+(p*100)+'%'});
+/* text size */
+var fs=100;function size(d){fs=Math.max(80,Math.min(150,fs+d));document.getElementById('read').style.fontSize=fs+'%'}
+document.getElementById('sm').onclick=function(){size(-10)};document.getElementById('lg').onclick=function(){size(10)};
+/* highlight */
+var hl=document.getElementById('hl');
+hl.addEventListener('pointerdown',function(e){e.preventDefault()});
+hl.onclick=function(){var s=window.getSelection();if(!s.rangeCount||s.isCollapsed)return;var r=s.getRangeAt(0);
+ if(!document.getElementById('read').contains(r.commonAncestorContainer))return;
+ var m=document.createElement('mark');try{m.appendChild(r.extractContents());r.insertNode(m)}catch(e){}s.removeAllRanges()};
+document.getElementById('read').addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('mark');if(m&&window.getSelection().isCollapsed){var p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);p.removeChild(m);p.normalize()}});
+/* timer */
+var sec=0,run=true,tm=document.getElementById('timer');
+setInterval(function(){if(!run)return;sec++;tm.textContent=Math.floor(sec/60)+':'+('0'+sec%60).slice(-2)},1000);
+tm.onclick=function(){run=!run;tm.style.opacity=run?1:.5};
+/* saving */
+function save(){try{var d={};inputs.forEach(function(i){d[i.dataset.q]=i.value});var c=document.querySelector('input[name=q14]:checked');d[14]=c?c.value:'';localStorage.setItem('ielts-recycling',JSON.stringify(d))}catch(e){}}
+try{var d=JSON.parse(localStorage.getItem('ielts-recycling')||'{}');inputs.forEach(function(i){if(d[i.dataset.q])i.value=d[i.dataset.q]});if(d[14]){var r=document.querySelector('input[name=q14][value='+d[14]+']');if(r)r.checked=true}}catch(e){}
+document.getElementById('qs').addEventListener('input',function(){save();clearMarks()});
+document.getElementById('qs').addEventListener('change',save);
+/* checking */
+function clearMarks(){[].forEach.call(document.querySelectorAll('.b,.opt'),function(b){b.classList.remove('ok','bad');var k=b.querySelector('.k');if(k)k.remove()});document.getElementById('score').style.display='none'}
+document.getElementById('chk').onclick=function(){clearMarks();var n=0;
+ inputs.forEach(function(i){var q=i.dataset.q,w=i.parentNode,ok=KEY[q].indexOf(norm(i.value))>-1;
+  w.classList.add(ok?'ok':'bad');if(ok)n++;var k=document.createElement('span');k.className='k';k.textContent=ok?'✓':'→ '+SHOW[q];w.appendChild(k)});
+ var c=document.querySelector('input[name=q14]:checked');
+ [].forEach.call(document.querySelectorAll('.opt'),function(o){if(o.dataset.v==='c')o.classList.add('ok');else if(c&&o.dataset.v===c.value)o.classList.add('bad')});
+ if(c&&c.value==='c')n++;
+ var s=document.getElementById('score');s.style.display='block';s.textContent='Score: '+n+' / 14 · Time: '+tm.textContent;run=false;
+ if(app.dataset.mode==='text')setMode('q');s.scrollIntoView({block:'center'})};
+document.getElementById('rst').onclick=function(){inputs.forEach(function(i){i.value=''});var c=document.querySelector('input[name=q14]:checked');if(c)c.checked=false;clearMarks();save();sec=0;run=true;tm.textContent='0:00';tm.style.opacity=1};
+</script>
+</body>
+</html>
